@@ -42,51 +42,51 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v5.24.6` (2026-11-25)
+- **Latest**: `v5.24.7` (2026-12-10)
 - **Last commit**: 2026-12-08
 - **Assets in release**: 18
 
 ## Popularity
 
-- **Stars**: 2,613 · **Forks**: 142 · **Open issues**: 191 · **Contributors**: 47
+- **Stars**: 2,615 · **Forks**: 142 · **Open issues**: 191 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 135 · **Merged PRs**: 291 · **Open PRs**: 1 · **Closed issues**: 186 · **Open issues**: 5 · **Commits**: 375
+- **Releases**: 136 · **Merged PRs**: 291 · **Open PRs**: 1 · **Closed issues**: 186 · **Open issues**: 5 · **Commits**: 375
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 1 | 2 | 1 | 0 | 0 | 17 |
-| last60d | 2026-10-10 | 2 | 4 | 1 | 0 | 0 | 21 |
-| 90d | 2026-09-10 | 3 | 6 | 1 | 1 | 0 | 25 |
-| last180d | 2026-06-12 | 5 | 11 | 1 | 4 | 1 | 35 |
-| 360d | 2025-12-14 | 9 | 22 | 1 | 5 | 1 | 51 |
-| last720d | 2024-12-19 | 25 | 39 | 1 | 17 | 1 | 72 |
+| 30d | 2026-11-10 | 2 | 2 | 1 | 0 | 0 | 17 |
+| last60d | 2026-10-11 | 3 | 4 | 1 | 0 | 0 | 21 |
+| 90d | 2026-09-11 | 4 | 6 | 1 | 1 | 0 | 25 |
+| last180d | 2026-06-13 | 6 | 11 | 1 | 4 | 1 | 35 |
+| 360d | 2025-12-15 | 10 | 22 | 1 | 5 | 1 | 51 |
+| last720d | 2024-12-20 | 26 | 39 | 1 | 16 | 1 | 72 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/checksums.txt) | 790 B | `other` |
-| [checksums.txt.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/checksums.txt.sigstore.json) | 3.8 KiB | `other` |
-| [pluto_5.24.6_darwin_amd64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_darwin_amd64.tar.gz) | 10.5 MiB | `native/darwin/x64` |
-| [pluto_5.24.6_darwin_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_darwin_amd64.tar.gz.sigstore.json) | 4.0 KiB | `native/darwin/x64` |
-| [pluto_5.24.6_darwin_arm64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_darwin_arm64.tar.gz) | 9.4 MiB | `native/darwin/arm64` |
-| [pluto_5.24.6_darwin_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_darwin_arm64.tar.gz.sigstore.json) | 3.9 KiB | `native/darwin/arm64` |
-| [pluto_5.24.6_linux_amd64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_linux_amd64.tar.gz) | 10.3 MiB | `native/linux/x64` |
-| [pluto_5.24.6_linux_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_linux_amd64.tar.gz.sigstore.json) | 3.9 KiB | `native/linux/x64` |
-| [pluto_5.24.6_linux_arm64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_linux_arm64.tar.gz) | 9.0 MiB | `native/linux/arm64` |
-| [pluto_5.24.6_linux_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_linux_arm64.tar.gz.sigstore.json) | 3.9 KiB | `native/linux/arm64` |
-| [pluto_5.24.6_linux_armv6.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_linux_armv6.tar.gz) | 9.7 MiB | `native/linux/arm` |
-| [pluto_5.24.6_linux_armv6.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_linux_armv6.tar.gz.sigstore.json) | 3.8 KiB | `native/linux/arm` |
-| [pluto_5.24.6_linux_armv7.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_linux_armv7.tar.gz) | 9.7 MiB | `native/linux/arm` |
-| [pluto_5.24.6_linux_armv7.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_linux_armv7.tar.gz.sigstore.json) | 3.9 KiB | `native/linux/arm` |
-| [pluto_5.24.6_windows_amd64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_windows_amd64.tar.gz) | 10.5 MiB | `native/win/x64` |
-| [pluto_5.24.6_windows_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_windows_amd64.tar.gz.sigstore.json) | 3.9 KiB | `native/win/x64` |
-| [pluto_5.24.6_windows_arm64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_windows_arm64.tar.gz) | 9.1 MiB | `native/win/arm64` |
-| [pluto_5.24.6_windows_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.6/pluto_5.24.6_windows_arm64.tar.gz.sigstore.json) | 3.9 KiB | `native/win/arm64` |
+| [checksums.txt](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/checksums.txt) | 790 B | `other` |
+| [checksums.txt.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/checksums.txt.sigstore.json) | 3.8 KiB | `other` |
+| [pluto_5.24.7_darwin_amd64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_darwin_amd64.tar.gz) | 10.5 MiB | `native/darwin/x64` |
+| [pluto_5.24.7_darwin_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_darwin_amd64.tar.gz.sigstore.json) | 3.9 KiB | `native/darwin/x64` |
+| [pluto_5.24.7_darwin_arm64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_darwin_arm64.tar.gz) | 9.4 MiB | `native/darwin/arm64` |
+| [pluto_5.24.7_darwin_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_darwin_arm64.tar.gz.sigstore.json) | 3.9 KiB | `native/darwin/arm64` |
+| [pluto_5.24.7_linux_amd64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_amd64.tar.gz) | 10.3 MiB | `native/linux/x64` |
+| [pluto_5.24.7_linux_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_amd64.tar.gz.sigstore.json) | 3.7 KiB | `native/linux/x64` |
+| [pluto_5.24.7_linux_arm64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_arm64.tar.gz) | 9.0 MiB | `native/linux/arm64` |
+| [pluto_5.24.7_linux_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_arm64.tar.gz.sigstore.json) | 3.9 KiB | `native/linux/arm64` |
+| [pluto_5.24.7_linux_armv6.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_armv6.tar.gz) | 9.7 MiB | `native/linux/arm` |
+| [pluto_5.24.7_linux_armv6.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_armv6.tar.gz.sigstore.json) | 3.7 KiB | `native/linux/arm` |
+| [pluto_5.24.7_linux_armv7.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_armv7.tar.gz) | 9.7 MiB | `native/linux/arm` |
+| [pluto_5.24.7_linux_armv7.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_armv7.tar.gz.sigstore.json) | 4.0 KiB | `native/linux/arm` |
+| [pluto_5.24.7_windows_amd64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_windows_amd64.tar.gz) | 10.5 MiB | `native/win/x64` |
+| [pluto_5.24.7_windows_amd64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_windows_amd64.tar.gz.sigstore.json) | 3.9 KiB | `native/win/x64` |
+| [pluto_5.24.7_windows_arm64.tar.gz](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_windows_arm64.tar.gz) | 9.1 MiB | `native/win/arm64` |
+| [pluto_5.24.7_windows_arm64.tar.gz.sigstore.json](https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_windows_arm64.tar.gz.sigstore.json) | 3.9 KiB | `native/win/arm64` |
 
 ## Improve this data
 
@@ -97,4 +97,4 @@ Install metadata for pluto lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T12:59:06Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T15:44:51Z._
