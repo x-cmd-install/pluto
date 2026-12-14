@@ -30,7 +30,7 @@ Overall score: **4.7 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 5/27 approved changesets -- score normalized to 1
+- **Code-Review** (1/10) — Found 4/25 approved changesets -- score normalized to 1
 - **Packaging** (-1/10) — packaging workflow not detected
 - **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,617 · **Forks**: 143 · **Open issues**: 191 · **Contributors**: 47
+- **Stars**: 2,619 · **Forks**: 143 · **Open issues**: 191 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 136 · **Merged PRs**: 292 · **Open PRs**: 1 · **Closed issues**: 186 · **Open issues**: 5 · **Commits**: 376
+- **Releases**: 136 · **Merged PRs**: 292 · **Open PRs**: 2 · **Closed issues**: 186 · **Open issues**: 5 · **Commits**: 376
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 2 | 3 | 1 | 0 | 0 | 10 |
-| last60d | 2026-10-14 | 3 | 5 | 1 | 0 | 0 | 22 |
-| 90d | 2026-09-14 | 4 | 7 | 1 | 0 | 0 | 22 |
-| last180d | 2026-06-16 | 6 | 12 | 1 | 4 | 1 | 36 |
-| 360d | 2025-12-18 | 10 | 23 | 1 | 5 | 1 | 52 |
-| last720d | 2024-12-23 | 26 | 39 | 1 | 16 | 1 | 73 |
+| 30d | 2026-11-14 | 2 | 3 | 2 | 0 | 0 | 10 |
+| last60d | 2026-10-15 | 3 | 5 | 2 | 0 | 0 | 22 |
+| 90d | 2026-09-15 | 4 | 6 | 2 | 0 | 0 | 22 |
+| last180d | 2026-06-17 | 6 | 12 | 2 | 4 | 1 | 36 |
+| 360d | 2025-12-19 | 10 | 23 | 2 | 5 | 1 | 52 |
+| last720d | 2024-12-24 | 25 | 39 | 2 | 16 | 1 | 72 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for pluto lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T14:41:52Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:38:28Z._
