@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 790,
       "digest": "sha256:b416be676adb1be722824c7844fa818a28ae5ea984db792d800f8d8165f8ae85",
-      "download_count": 4155,
+      "download_count": 4470,
       "created_at": "2026-12-10T13:44:36Z",
       "updated_at": "2026-12-10T13:44:36Z",
       "browser_download_url": "https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/checksums.txt"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 3933,
       "digest": "sha256:849c72bde8335c919cbdadba1ef1ec17b2894f7ff8144263da2ff221c9c5ee1e",
-      "download_count": 3224,
+      "download_count": 3465,
       "created_at": "2026-12-10T13:44:38Z",
       "updated_at": "2026-12-10T13:44:38Z",
       "browser_download_url": "https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/checksums.txt.sigstore.json"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 11006187,
       "digest": "sha256:cf3d98a01f62d20078bf3b3ef8f82e91acc979692daa5ec0067e40dc68fab417",
-      "download_count": 105,
+      "download_count": 122,
       "created_at": "2026-12-10T13:44:35Z",
       "updated_at": "2026-12-10T13:44:36Z",
       "browser_download_url": "https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_darwin_amd64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 9873528,
       "digest": "sha256:33b1d8742c948d54c1168bdec72792bd24372850f19a20ceb653a02d47a2bb7b",
-      "download_count": 715,
+      "download_count": 759,
       "created_at": "2026-12-10T13:44:33Z",
       "updated_at": "2026-12-10T13:44:34Z",
       "browser_download_url": "https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_darwin_arm64.tar.gz"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 10774244,
       "digest": "sha256:32893d46f2af9de39c124e09be8ab64bfbe36479c672fd4528b304907e7df7cb",
-      "download_count": 13477,
+      "download_count": 14409,
       "created_at": "2026-12-10T13:44:35Z",
       "updated_at": "2026-12-10T13:44:36Z",
       "browser_download_url": "https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_amd64.tar.gz"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 3793,
       "digest": "sha256:64fd6f79fcdba2459739e6a0b93a667ce08bce74deb50f193b803aa048e2d7f7",
-      "download_count": 389,
+      "download_count": 394,
       "created_at": "2026-12-10T13:44:37Z",
       "updated_at": "2026-12-10T13:44:38Z",
       "browser_download_url": "https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_amd64.tar.gz.sigstore.json"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 9403189,
       "digest": "sha256:339a176929daf16db03be4fe0a397b3dd52984bbc29bfaac89bb295199462a4c",
-      "download_count": 848,
+      "download_count": 973,
       "created_at": "2026-12-10T13:44:35Z",
       "updated_at": "2026-12-10T13:44:36Z",
       "browser_download_url": "https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_arm64.tar.gz"
@@ -499,7 +499,7 @@
       "state": "uploaded",
       "size": 10207817,
       "digest": "sha256:4b8ff9ba4073ef7d946cd6aa94e095bfc5ecc6eb8c4b1ead060b078615e365a4",
-      "download_count": 5,
+      "download_count": 6,
       "created_at": "2026-12-10T13:44:34Z",
       "updated_at": "2026-12-10T13:44:34Z",
       "browser_download_url": "https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_linux_armv7.tar.gz"
@@ -571,7 +571,7 @@
       "state": "uploaded",
       "size": 11051708,
       "digest": "sha256:c44305defdd71014da05123a634fe59bee29d2841b341c0d33815b58f5ce4013",
-      "download_count": 222,
+      "download_count": 248,
       "created_at": "2026-12-10T13:44:34Z",
       "updated_at": "2026-12-10T13:44:35Z",
       "browser_download_url": "https://github.com/FairwindsOps/pluto/releases/download/v5.24.7/pluto_5.24.7_windows_amd64.tar.gz"
