@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 2,621 · **Forks**: 143 · **Open issues**: 191 · **Contributors**: 47
+- **Stars**: 2,622 · **Forks**: 144 · **Open issues**: 191 · **Contributors**: 47
 
 ## Totals (cumulative)
 
-- **Releases**: 136 · **Merged PRs**: 292 · **Open PRs**: 3 · **Closed issues**: 186 · **Open issues**: 5 · **Commits**: 380
+- **Releases**: 136 · **Merged PRs**: 292 · **Open PRs**: 6 · **Closed issues**: 186 · **Open issues**: 5 · **Commits**: 380
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 2 | 3 | 0 | 0 | 6 |
-| last60d | 2026-10-28 | 3 | 5 | 3 | 0 | 0 | 26 |
-| 90d | 2026-09-28 | 3 | 5 | 3 | 0 | 0 | 26 |
-| last180d | 2026-06-30 | 6 | 12 | 3 | 3 | 1 | 40 |
-| 360d | 2026-01-01 | 10 | 23 | 3 | 5 | 1 | 56 |
-| last720d | 2025-01-06 | 24 | 38 | 3 | 16 | 1 | 75 |
+| 30d | 2026-11-28 | 1 | 2 | 6 | 0 | 0 | 6 |
+| last60d | 2026-10-29 | 3 | 5 | 6 | 0 | 0 | 23 |
+| 90d | 2026-09-29 | 3 | 5 | 6 | 0 | 0 | 26 |
+| last180d | 2026-07-01 | 6 | 12 | 6 | 3 | 1 | 40 |
+| 360d | 2026-01-02 | 10 | 23 | 6 | 5 | 1 | 56 |
+| last720d | 2025-01-07 | 24 | 38 | 6 | 16 | 1 | 75 |
 
 ## Release assets
 
@@ -97,4 +97,4 @@ Install metadata for pluto lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T06:55:36Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T07:50:40Z._
